@@ -68,5 +68,5 @@ IPv7 is a network-layer protocol addressing critical security gaps in current IP
 ## Contact
 
 - **Author**: Arunkumar Subbiah
-- **Email**: ak.nadar@apexadversary.com
+- **Email**: arunkumar.subbiah@apexadversary.com
 - **GitHub**: [@46y9qkpkjc-ui](https://github.com/46y9qkpkjc-ui)
